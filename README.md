@@ -68,5 +68,5 @@ These values are near the top of `main.asm`, except the darkness threshold, whic
 - Store the password and messages in flash instead of RAM
 
 ## About this project
-
-Final project for the Microprocessors Lab (COE324) at the Lebanese American University, Fall 2026.
+I built this with my teammates as the final project for our Microprocessors Lab (COE324) at the Lebanese American University, Fall 2026. We used Claude as an AI assistant for the code, then wired the circuit and ran the program on the real board.
+The biggest thing I took from it is how interrupts let one small processor keep time, read sensors and react to a button without missing anything.
