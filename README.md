@@ -1,7 +1,9 @@
 # HCS12 Password-Protected Task Controller
 
 An embedded program for the Freescale HCS12 microcontroller, written entirely in assembly. After the user enters a password on DIP switches, a hardware timer interrupt moves the system between tasks that control LEDs, read analog sensors and update an LCD. A push button interrupt can end the program at any time.
+![Demo of the project running on the board](demo.gif)
 
+*Freescale project board with an Axiom HCS12 module. Some parts are sped up.*
 ## What it does
 
 1. **Password:** the LCD shows "Enter Password" and the program waits until the 4 DIP switches match the saved value. An LED then turns on and the LCD shows "CORRECT".
